@@ -1,5 +1,7 @@
 # Runbook: deploy a backend service (Render)
 
+> Moving to Google Cloud Run? See [move-to-cloud-run.md](move-to-cloud-run.md). Once a service runs there, deploy it with `cloud-run/deploy-cloud-run.ps1 -Services <name>` instead of the Render steps below.
+
 All 20 `aivorah-*-service` repos deploy the same way: Render builds and starts the service automatically when its default branch changes.
 
 | Setting | Value |
